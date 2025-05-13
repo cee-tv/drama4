@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@ffmpeg/ffmpeg": "^0.12.10",
+    "@ffmpeg/ffmpeg": "^0.12.15",
     "@nextui-org/react": "^2.3.6",
     "@vidstack/react": "^1.10.9",
     "child_process": "^1.0.2",
